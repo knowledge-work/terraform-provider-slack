@@ -1,5 +1,10 @@
 # Changelog
 
+## [v0.1.1](https://github.com/knowledge-work/terraform-provider-slack/compare/v0.1...v0.1.1) - 2026-12-14
+
+- chore(renovate): inline the shared preset settings this repository uses by @mado-m in https://github.com/knowledge-work/terraform-provider-slack/pull/55
+- :arrow_up: Update crazy-max/ghaction-import-gpg action to v7.1.0 by @renovate[bot] in https://github.com/knowledge-work/terraform-provider-slack/pull/60
+
 ## [v0.1.0](https://github.com/knowledge-work/terraform-provider-slack/compare/v0.0.1...v0.1.0) - 2026-10-23
 
 - :arrow_up: [CI] Renovate 設定を共通設定に移行 by @hori-ryota in https://github.com/knowledge-work/terraform-provider-slack/pull/6
